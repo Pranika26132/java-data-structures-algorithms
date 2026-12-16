@@ -1,9 +1,7 @@
 
 # Java Data Structures & Algorithms
 
-A collection of Java projects completed as part of **Duke University's CompSci 201: Data Structures and Algorithms** (Fall 2026). These projects explore object-oriented programming, data structures, algorithm design, graph traversal, probability, and compression.
-
-These are academic assignments, not independent products. Course-provided starter code, tests, data files, and assignment instructions are not included.
+A collection of Java projects completed as part of **Duke University's CompSci 201: Data Structures and Algorithms** (Fall 2026). These projects explore object-oriented programming, data structures, algorithm design, graph traversal, probability, and compression. Course-provided starter code, tests, data files, and assignment instructions are not included.
 
 ## Projects
 
